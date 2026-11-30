@@ -1,0 +1,4 @@
+modal>=1.6
+pillow
+# local MLX path: ltx-2-mlx (github.com/xocialize/ltx-2-mlx)
+# audio check: mlx-whisper

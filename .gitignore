@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+film/
+models/
+*.mp4
+*.wav
+*.png
+speech.json
+.DS_Store
